@@ -1,5 +1,7 @@
 My Musical Suggester expands on Multiple Viewpoint Models and Variable Markov Oracles for generating multiple solutions, e.g. continuations, for a given musical context, ordered by their similarity to the original, so that the user can make his choice or even, from time to time, provoke the composer to come up with new ideas.
 
+This software appeared in the context of my Master's Dissertation in Informatics and Computation Engineering.
+
 This wiki provides documentation for both users and developers.
 
 ### User Documentation
