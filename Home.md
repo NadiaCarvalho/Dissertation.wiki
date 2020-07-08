@@ -2,6 +2,8 @@ My Musical Suggester expands on Multiple Viewpoint Models and Variable Markov Or
 
 This software appeared in the context of my Master's Dissertation in Informatics and Computation Engineering.
 
+> Space for Demos
+
 This wiki provides documentation for both users and developers.
 
 ### User Documentation
