@@ -26,7 +26,7 @@ To use **My Musical Suggester**, you should:
     <li> Then, in MuseScore, go to the <b>Plugin Manager</b> in the Plugin tabs. </li>
     <li> Check the tick box with the name MyMusicalSuggester.</li>
     <li> After selecting the Plugin tab again, MyMusicalSuggester should appear after an horizontal line. </li>
-    <li> To Start, click on that button. The application will start with the actual opened score as the "principal" music. </li>
+    <li> To Start, click on that button. The application will start with the actual open score as the "principal" music. </li>
   </ol>
 </li>
 </ol>
