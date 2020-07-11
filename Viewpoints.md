@@ -1,4 +1,8 @@
-##  Multiple Viewpoint Models
+##  Multiple Viewpoint Model
+
+The multiple viewpoint systems emerged as an extension of the duple pitch-duration formal string representations. It expands the former formal string representations by including secondary structural information, notably implicit elements in the symbolic music manifestation, such as the beginning and end of phrases. These systems use domain knowledge to derive new representations for encoding temporal events from the musical structure by abstracting properties types. 
+
+Each viewpoint represents a different attribute of the musical structure. The list of all the viewpoints implemented is shown below, organized by category, with the respective viewpoint from which it is derived, if existent and the information (part or inter-part) from which it is extracted.
 
 
 | Index      	| Name                       	| Part/Inter-Part 	| Category                     	| Derived From                    	| Definition                                                                                                                                                                           	| Type                   	|
