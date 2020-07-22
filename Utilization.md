@@ -31,7 +31,7 @@ In the viewpoints menu, we can:
 
 ### Generation Menu:
 
-<img src="https://github.com/NadiaCarvalho/Dissertation/blob/master/wiki/menu_generation.png" width="500"/>
+<img src="https://github.com/NadiaCarvalho/Dissertation/blob/master/wiki/menu_oracles.png" width="500"/>
 
 In the generation menu, we can:
 
