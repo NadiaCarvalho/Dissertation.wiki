@@ -6,10 +6,9 @@ We can go back and forward between menus, using the _back_ and _next_ buttons in
 
 <img src="https://github.com/NadiaCarvalho/Dissertation/blob/master/wiki/GUI.png" width="500"/>
 
-
 ### Database Menu:
 
-<img src="https://github.com/NadiaCarvalho/Dissertation/blob/master/wiki/menu_database.png" width="500"/>
+<img style="float: left; margin-right: 1em;" src="https://github.com/NadiaCarvalho/Dissertation/blob/master/wiki/menu_database.png" width="300" markdown="1"/>
 
 In the database menu, we can:
 
@@ -23,15 +22,16 @@ In the database menu, we can:
 
 ### Viewpoints Menu:
 
-<img src="https://github.com/NadiaCarvalho/Dissertation/blob/master/wiki/menu_viewpoints.png" width="500"/>
+<center><img style="float: left" src="https://github.com/NadiaCarvalho/Dissertation/blob/master/wiki/menu_viewpoints.png" width="400" markdown="1"/></center>
 
 In the viewpoints menu, we can:
 
 *
 
+
 ### Generation Menu:
 
-<img src="https://github.com/NadiaCarvalho/Dissertation/blob/master/wiki/menu_oracles.png" width="500"/>
+<img style="float: left; margin-right: 1em;" src="https://github.com/NadiaCarvalho/Dissertation/blob/master/wiki/menu_oracles.png" width="400" markdown="1"/>
 
 In the generation menu, we can:
 
