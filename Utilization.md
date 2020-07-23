@@ -26,8 +26,17 @@ In the database menu, we can:
 
 In the viewpoints menu, we can:
 
-*
+* Calculate and View Automatic Weights (even if not using, you should start by clicking on this button to see the information).
 
+* View statistical information for every viewpoint in the music loaded, by clicking on the tab of the type of viewpoint we want to observe and search for the viewpoint in the left panel.
+
+* Choose the weights for viewpoint by changing the bar next to _Choose Weight_. To the left, the weight is 0, to the right, it is 100.
+
+* Choose the if the weight is fixed (hard constraint) by clicking on the checkbox next to _Fixed Weight?_.
+
+* Eliminate all weights (all to 0). Note: Then you can set the values you want. At least one must be higher than 0.
+
+* Equalize all weights (all to 50).
 
 ### Generation Menu:
 
@@ -35,4 +44,12 @@ In the viewpoints menu, we can:
 
 In the generation menu, we can:
 
-*
+* Choose the type of oracle to generate: from a single part and from multiple parts.
+
+* If we choose a single part generation, we must select the part we want to generate.
+
+* Then click on _Generate Oracle_.
+
+* After the oracle is constructed, we must define the number of sequences to generate in the number box.
+
+* Then click on _Generate Sequences_ and wait. A dialogue will appear at the end of the generation.
